@@ -1,0 +1,3263 @@
+{
+  "seedVersion": 1,
+  "muscleGroups": [
+    {
+      "id": "mg_chest",
+      "name": "Chest",
+      "category": "CHEST"
+    },
+    {
+      "id": "mg_back",
+      "name": "Back",
+      "category": "BACK"
+    },
+    {
+      "id": "mg_lats",
+      "name": "Lats",
+      "category": "BACK"
+    },
+    {
+      "id": "mg_shoulders",
+      "name": "Shoulders",
+      "category": "SHOULDERS"
+    },
+    {
+      "id": "mg_rear_delts",
+      "name": "Rear Delts",
+      "category": "SHOULDERS"
+    },
+    {
+      "id": "mg_biceps",
+      "name": "Biceps",
+      "category": "BICEPS"
+    },
+    {
+      "id": "mg_forearms",
+      "name": "Forearms",
+      "category": "BICEPS"
+    },
+    {
+      "id": "mg_triceps",
+      "name": "Triceps",
+      "category": "TRICEPS"
+    },
+    {
+      "id": "mg_quads",
+      "name": "Quads",
+      "category": "LEGS"
+    },
+    {
+      "id": "mg_hamstrings",
+      "name": "Hamstrings",
+      "category": "LEGS"
+    },
+    {
+      "id": "mg_calves",
+      "name": "Calves",
+      "category": "LEGS"
+    },
+    {
+      "id": "mg_glutes",
+      "name": "Glutes",
+      "category": "GLUTES"
+    },
+    {
+      "id": "mg_core",
+      "name": "Core",
+      "category": "CORE"
+    },
+    {
+      "id": "mg_full_body",
+      "name": "Full Body",
+      "category": "FULL_BODY"
+    },
+    {
+      "id": "mg_cardio",
+      "name": "Cardio",
+      "category": "CARDIO"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "eq_barbell",
+      "name": "Barbell"
+    },
+    {
+      "id": "eq_dumbbell",
+      "name": "Dumbbell"
+    },
+    {
+      "id": "eq_machine",
+      "name": "Machine"
+    },
+    {
+      "id": "eq_cable",
+      "name": "Cable"
+    },
+    {
+      "id": "eq_bodyweight",
+      "name": "Bodyweight"
+    },
+    {
+      "id": "eq_kettlebell",
+      "name": "Kettlebell"
+    },
+    {
+      "id": "eq_band",
+      "name": "Resistance Band"
+    },
+    {
+      "id": "eq_other",
+      "name": "Other"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_bb_bench",
+      "name": "Barbell Bench Press",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_triceps",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Lie flat on a bench with eyes under the bar, feet planted, and shoulder blades retracted.",
+      "executionSteps": [
+        "Unrack the bar straight over the chest with wrists stacked.",
+        "Lower smoothly to mid-chest with elbows around 45 degrees.",
+        "Press upward and slightly back until arms lock out."
+      ],
+      "commonMistakes": [
+        "Flaring elbows out to 90 degrees.",
+        "Bouncing the bar off the chest.",
+        "Lifting hips off the bench."
+      ],
+      "suggestedRepMin": 6,
+      "suggestedRepMax": 10,
+      "alternativeIds": [
+        "ex_db_bench",
+        "ex_db_chest_press",
+        "ex_incline_db_press",
+        "ex_machine_chest_press"
+      ],
+      "videoFile": "barbell-bench-press.mp4"
+    },
+    {
+      "id": "ex_incline_bb_bench",
+      "name": "Incline Barbell Bench Press",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_shoulders",
+        "mg_triceps"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Set bench to 30 degrees, plant feet firmly, and grip bar slightly wider than shoulder width.",
+      "executionSteps": [
+        "Unrack bar above upper chest.",
+        "Lower with control to the collarbone/upper chest area.",
+        "Drive bar up to lockout without shrugging shoulders."
+      ],
+      "commonMistakes": [
+        "Setting bench angle too steep (turns into shoulder press).",
+        "Losing upper-back tightness."
+      ],
+      "suggestedRepMin": 6,
+      "suggestedRepMax": 10,
+      "alternativeIds": [
+        "ex_incline_db_press",
+        "ex_incline_machine_press",
+        "ex_bb_bench"
+      ],
+      "videoFile": "incline-bench-press.mp4"
+    },
+    {
+      "id": "ex_decline_bb_bench",
+      "name": "Decline Barbell Bench Press",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_triceps",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Secure legs on a decline bench and grip barbell slightly wider than shoulders.",
+      "executionSteps": [
+        "Unrack above lower chest.",
+        "Lower under control to the bottom of the sternum.",
+        "Press back up smoothly to full extension."
+      ],
+      "commonMistakes": [
+        "Dropping the bar too quickly.",
+        "Grip too narrow causing wrist strain."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_chest_dip",
+        "ex_bb_bench",
+        "ex_cable_fly_high"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_db_bench",
+      "name": "Dumbbell Bench Press",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_triceps",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Lie flat holding dumbbells above the chest with neutral or slightly angled wrists.",
+      "executionSteps": [
+        "Retract shoulder blades and plant feet.",
+        "Lower dumbbells to chest level getting a controlled stretch.",
+        "Press back up along a slight inward arc."
+      ],
+      "commonMistakes": [
+        "Clanking dumbbells aggressively at the top.",
+        "Allowing shoulders to roll forward."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_bb_bench",
+        "ex_db_chest_press",
+        "ex_machine_chest_press"
+      ],
+      "videoFile": "dumbbell-bench-press.mp4"
+    },
+    {
+      "id": "ex_db_chest_press",
+      "name": "Dumbbell Chest Press",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_triceps",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Sit on a flat bench with dumbbells on thighs, then lie back pressing them overhead.",
+      "executionSteps": [
+        "Keep forearms vertical and elbows tucked around 45 degrees.",
+        "Lower smoothly until upper arms reach torso level.",
+        "Drive straight up squeezing the chest."
+      ],
+      "commonMistakes": [
+        "Half-repping range of motion.",
+        "Overarching the lower back."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_bb_bench",
+        "ex_db_bench",
+        "ex_machine_chest_press"
+      ],
+      "videoFile": "dumbbell-bench-press.mp4"
+    },
+    {
+      "id": "ex_incline_db_press",
+      "name": "Incline Dumbbell Press",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_shoulders",
+        "mg_triceps"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Set bench to 30 degrees and hold dumbbells above the upper chest.",
+      "executionSteps": [
+        "Lower dumbbells until sides of chest feel a stretch.",
+        "Press up and slightly inward until arms straighten.",
+        "Maintain constant shoulder retraction."
+      ],
+      "commonMistakes": [
+        "Bench angled above 45 degrees.",
+        "Letting wrists bend backward."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_incline_bb_bench",
+        "ex_incline_machine_press",
+        "ex_db_bench"
+      ],
+      "videoFile": "incline-dumbbell-bench-press.mp4"
+    },
+    {
+      "id": "ex_machine_chest_press",
+      "name": "Machine Chest Press",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_triceps",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Adjust seat so handles align with mid-chest and keep back flat against pad.",
+      "executionSteps": [
+        "Grip handles firmly with elbows slightly tucked.",
+        "Press forward until arms are just short of hard lockout.",
+        "Return slowly until weight stack nearly touches."
+      ],
+      "commonMistakes": [
+        "Seat set too high putting stress on shoulders.",
+        "Letting head drift forward off the pad."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_bb_bench",
+        "ex_db_bench",
+        "ex_push_up"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_incline_machine_press",
+      "name": "Incline Machine Chest Press",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_shoulders",
+        "mg_triceps"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Sit snugly with handles aligned to upper chest and feet flat.",
+      "executionSteps": [
+        "Press smoothly along the angled track.",
+        "Pause briefly at peak contraction.",
+        "Lower under 2-second control."
+      ],
+      "commonMistakes": [
+        "Shrugging shoulders toward ears.",
+        "Using momentum."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_incline_db_press",
+        "ex_incline_bb_bench"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_cable_fly",
+      "name": "Cable Chest Fly",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Stand centered between pulleys at shoulder height with one foot staggered forward.",
+      "executionSteps": [
+        "Maintain a slight fixed bend in the elbows.",
+        "Bring hands together in a wide hugging arc in front of chest.",
+        "Open back smoothly until a comfortable stretch is felt."
+      ],
+      "commonMistakes": [
+        "Turning the fly into a pressing movement.",
+        "Rounding the shoulders at the finish."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_db_fly",
+        "ex_pec_deck",
+        "ex_cable_fly_high"
+      ],
+      "videoFile": "cable-crossovers-bent-over.mp4"
+    },
+    {
+      "id": "ex_cable_fly_high",
+      "name": "High-to-Low Cable Crossover",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Set pulleys above head height, step forward, and hinge slightly at hips.",
+      "executionSteps": [
+        "Sweep handles downward and across the midline below the chest.",
+        "Squeeze chest for one second at the bottom.",
+        "Return slowly with chest lifted."
+      ],
+      "commonMistakes": [
+        "Pulling with momentum from the torso.",
+        "Bending elbows excessively."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_cable_fly",
+        "ex_pec_deck",
+        "ex_chest_dip"
+      ],
+      "videoFile": "cable-crossovers-bent-over.mp4"
+    },
+    {
+      "id": "ex_pec_deck",
+      "name": "Pec Deck Machine Fly",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Adjust seat height so arms are parallel to the floor and back rests firmly on pad.",
+      "executionSteps": [
+        "Squeeze arms together in front of chest keeping elbows soft.",
+        "Hold contraction for a beat.",
+        "Open slowly without letting shoulders roll forward."
+      ],
+      "commonMistakes": [
+        "Letting weights slam between reps.",
+        "Setting seat too low."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_cable_fly",
+        "ex_db_fly"
+      ],
+      "videoFile": "pec-dec.mp4"
+    },
+    {
+      "id": "ex_db_fly",
+      "name": "Dumbbell Chest Fly",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Lie flat holding light-to-moderate dumbbells over chest with palms facing inward.",
+      "executionSteps": [
+        "Keep a gentle bend in elbows and arc weights outward.",
+        "Stop when upper arms align roughly with bench level.",
+        "Squeeze chest to arc weights back to center."
+      ],
+      "commonMistakes": [
+        "Dropping arms too deep straining the shoulder capsule.",
+        "Using overly heavy weight."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_cable_fly",
+        "ex_pec_deck"
+      ],
+      "videoFile": "dumbbell-flys.mp4"
+    },
+    {
+      "id": "ex_push_up",
+      "name": "Push-Up",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_triceps",
+        "mg_shoulders",
+        "mg_core"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "BODYWEIGHT",
+      "startingPosition": "Set hands slightly wider than shoulder width in a straight high-plank position.",
+      "executionSteps": [
+        "Brace core and glutes so hips stay level.",
+        "Lower chest until it nearly touches the floor.",
+        "Push evenly through palms back to start."
+      ],
+      "commonMistakes": [
+        "Sagging lower back.",
+        "Flaring elbows straight out."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_machine_chest_press",
+        "ex_db_bench"
+      ],
+      "videoFile": "push-up.mp4"
+    },
+    {
+      "id": "ex_chest_dip",
+      "name": "Parallel Bar Dip (Chest Lean)",
+      "category": "CHEST",
+      "primaryMuscleId": "mg_chest",
+      "secondaryMuscleIds": [
+        "mg_triceps",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "BODYWEIGHT",
+      "startingPosition": "Support yourself on parallel bars with torso leaned forward about 20 degrees.",
+      "executionSteps": [
+        "Bend elbows slowly until upper arms reach parallel.",
+        "Drive back up keeping the slight forward lean.",
+        "Maintain shoulder depression throughout."
+      ],
+      "commonMistakes": [
+        "Dropping recklessly below comfortable depth.",
+        "Shrugging shoulders up."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_decline_bb_bench",
+        "ex_push_up",
+        "ex_tricep_dip"
+      ],
+      "videoFile": "chest-dip.mp4"
+    },
+    {
+      "id": "ex_bb_row",
+      "name": "Barbell Bent-Over Row",
+      "category": "BACK",
+      "primaryMuscleId": "mg_back",
+      "secondaryMuscleIds": [
+        "mg_lats",
+        "mg_biceps",
+        "mg_rear_delts"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Hinge hips back to about 45 degrees holding barbell outside knees with a flat spine.",
+      "executionSteps": [
+        "Pull bar smoothly toward the lower ribs/upper abdomen.",
+        "Squeeze shoulder blades together at the top.",
+        "Lower with control maintaining torso angle."
+      ],
+      "commonMistakes": [
+        "Standing upright and jerking the bar.",
+        "Rounding the lower back."
+      ],
+      "suggestedRepMin": 6,
+      "suggestedRepMax": 10,
+      "alternativeIds": [
+        "ex_seated_cable_row",
+        "ex_one_arm_db_row",
+        "ex_chest_supported_row"
+      ],
+      "videoFile": "bent-over-row.mp4"
+    },
+    {
+      "id": "ex_seated_cable_row",
+      "name": "Seated Cable Row",
+      "category": "BACK",
+      "primaryMuscleId": "mg_back",
+      "secondaryMuscleIds": [
+        "mg_lats",
+        "mg_biceps",
+        "mg_rear_delts"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Sit upright with knees slightly bent, chest lifted, and grip the V-handle.",
+      "executionSteps": [
+        "Pull handle smoothly toward the lower sternum/navel.",
+        "Keep elbows close and retract shoulder blades.",
+        "Extend arms fully while staying tall."
+      ],
+      "commonMistakes": [
+        "Swinging backward with lower back momentum.",
+        "Shrugging traps upward."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_one_arm_db_row",
+        "ex_bb_row",
+        "ex_chest_supported_row"
+      ],
+      "videoFile": "seated-cable-row.mp4"
+    },
+    {
+      "id": "ex_one_arm_db_row",
+      "name": "One-Arm Dumbbell Row",
+      "category": "BACK",
+      "primaryMuscleId": "mg_lats",
+      "secondaryMuscleIds": [
+        "mg_back",
+        "mg_biceps",
+        "mg_rear_delts"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Brace one knee and hand on a flat bench, holding a dumbbell in the free hand.",
+      "executionSteps": [
+        "Pull elbow back toward your hip pocket.",
+        "Pause briefly squeezing the lat.",
+        "Lower straight down for a full controlled stretch."
+      ],
+      "commonMistakes": [
+        "Twisting torso aggressively to hoist weight.",
+        "Pulling vertically to the shoulder instead of the hip."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_seated_cable_row",
+        "ex_bb_row",
+        "ex_chest_supported_row"
+      ],
+      "videoFile": "tripod-dumbbell-row.mp4"
+    },
+    {
+      "id": "ex_lat_pulldown",
+      "name": "Lat Pulldown",
+      "category": "BACK",
+      "primaryMuscleId": "mg_lats",
+      "secondaryMuscleIds": [
+        "mg_back",
+        "mg_biceps"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Secure thighs under pads and grasp bar slightly wider than shoulder width.",
+      "executionSteps": [
+        "Depress shoulders and lean back slightly.",
+        "Pull bar smoothly toward the upper chest.",
+        "Control bar back up to a full overhead stretch."
+      ],
+      "commonMistakes": [
+        "Pulling behind the neck.",
+        "Leaning excessively far back turning it into a row."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_pull_up",
+        "ex_assisted_pull_up",
+        "ex_straight_arm_pulldown"
+      ],
+      "videoFile": "lat-pull-down.mp4"
+    },
+    {
+      "id": "ex_close_grip_pulldown",
+      "name": "Close-Grip Lat Pulldown",
+      "category": "BACK",
+      "primaryMuscleId": "mg_lats",
+      "secondaryMuscleIds": [
+        "mg_back",
+        "mg_biceps"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Attach a neutral V-handle, lock thighs under pad, and sit tall.",
+      "executionSteps": [
+        "Drive elbows down close to the ribcage.",
+        "Bring handle to upper chest without shrugging.",
+        "Return slowly until lats fully lengthen."
+      ],
+      "commonMistakes": [
+        "Using body swing to initiate reps.",
+        "Shortening the stretch at top."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_lat_pulldown",
+        "ex_chin_up"
+      ],
+      "videoFile": "v-bar-pull-down.mp4"
+    },
+    {
+      "id": "ex_pull_up",
+      "name": "Pull-Up",
+      "category": "BACK",
+      "primaryMuscleId": "mg_lats",
+      "secondaryMuscleIds": [
+        "mg_back",
+        "mg_biceps",
+        "mg_core"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "BODYWEIGHT",
+      "startingPosition": "Hang from bar with overhand grip slightly wider than shoulders and core braced.",
+      "executionSteps": [
+        "Pull chest up toward the bar by driving elbows down.",
+        "Clear chin comfortably above bar.",
+        "Lower under control to full dead hang."
+      ],
+      "commonMistakes": [
+        "Kipping legs for momentum.",
+        "Stopping halfway down."
+      ],
+      "suggestedRepMin": 5,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_lat_pulldown",
+        "ex_assisted_pull_up",
+        "ex_chin_up"
+      ],
+      "videoFile": "wide-grip-pull-up.mp4"
+    },
+    {
+      "id": "ex_chin_up",
+      "name": "Chin-Up",
+      "category": "BACK",
+      "primaryMuscleId": "mg_lats",
+      "secondaryMuscleIds": [
+        "mg_biceps",
+        "mg_back"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "BODYWEIGHT",
+      "startingPosition": "Hang with underhand shoulder-width grip and engaged shoulders.",
+      "executionSteps": [
+        "Pull elbows down and in until chin passes the bar.",
+        "Pause cleanly at top.",
+        "Lower slowly with straight arms at bottom."
+      ],
+      "commonMistakes": [
+        "Not descending to full arm extension.",
+        "Swinging knees upward."
+      ],
+      "suggestedRepMin": 6,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_close_grip_pulldown",
+        "ex_pull_up",
+        "ex_lat_pulldown"
+      ],
+      "videoFile": "chin-up.mp4"
+    },
+    {
+      "id": "ex_assisted_pull_up",
+      "name": "Assisted Pull-Up Machine",
+      "category": "BACK",
+      "primaryMuscleId": "mg_lats",
+      "secondaryMuscleIds": [
+        "mg_back",
+        "mg_biceps"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Select counterweight, kneel on pad, and hold wide handles.",
+      "executionSteps": [
+        "Draw shoulder blades down and pull chest toward handles.",
+        "Pause briefly at peak height.",
+        "Lower slowly into a full stretch."
+      ],
+      "commonMistakes": [
+        "Bouncing off the bottom stop.",
+        "Rushing the eccentric."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_lat_pulldown",
+        "ex_pull_up"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_chest_supported_row",
+      "name": "Chest-Supported Machine Row",
+      "category": "BACK",
+      "primaryMuscleId": "mg_back",
+      "secondaryMuscleIds": [
+        "mg_lats",
+        "mg_biceps",
+        "mg_rear_delts"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Adjust chest pad so torso is supported and hands reach handles comfortably.",
+      "executionSteps": [
+        "Pull handles back squeezing shoulder blades together.",
+        "Hold briefly at peak contraction.",
+        "Extend arms fully keeping chest glued to pad."
+      ],
+      "commonMistakes": [
+        "Lifting chest off pad to cheat reps.",
+        "Shrugging upward."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_seated_cable_row",
+        "ex_one_arm_db_row",
+        "ex_bb_row"
+      ],
+      "videoFile": "machine-row.mp4"
+    },
+    {
+      "id": "ex_tbar_row",
+      "name": "T-Bar Row",
+      "category": "BACK",
+      "primaryMuscleId": "mg_back",
+      "secondaryMuscleIds": [
+        "mg_lats",
+        "mg_biceps",
+        "mg_rear_delts"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Straddle the bar, hinge hips firmly back, and hold handles with neutral spine.",
+      "executionSteps": [
+        "Drive elbows upward keeping bar close to chest.",
+        "Squeeze mid-back at top.",
+        "Lower slowly without rounding back."
+      ],
+      "commonMistakes": [
+        "Rounding lumbar spine under load.",
+        "Jerking hips upward."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_bb_row",
+        "ex_chest_supported_row",
+        "ex_seated_cable_row"
+      ],
+      "videoFile": "machine-t-bar-row.mp4"
+    },
+    {
+      "id": "ex_straight_arm_pulldown",
+      "name": "Straight-Arm Cable Pulldown",
+      "category": "BACK",
+      "primaryMuscleId": "mg_lats",
+      "secondaryMuscleIds": [
+        "mg_core"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Stand facing a high pulley holding a straight bar with slight hip hinge.",
+      "executionSteps": [
+        "Keep arms nearly straight and sweep bar down to thighs.",
+        "Squeeze lats at the bottom.",
+        "Control bar smoothly back overhead."
+      ],
+      "commonMistakes": [
+        "Turning it into a tricep pushdown by bending elbows.",
+        "Overarching back."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_lat_pulldown",
+        "ex_db_pullover"
+      ],
+      "videoFile": "straight-arm-lat-pull-down.mp4"
+    },
+    {
+      "id": "ex_db_pullover",
+      "name": "Dumbbell Pullover",
+      "category": "BACK",
+      "primaryMuscleId": "mg_lats",
+      "secondaryMuscleIds": [
+        "mg_chest",
+        "mg_triceps"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Lie across or along a flat bench holding one dumbbell vertically above chest.",
+      "executionSteps": [
+        "With slightly bent elbows, arc dumbbell slowly behind head.",
+        "Stop at a comfortable shoulder stretch.",
+        "Pull weight back above chest engaging lats."
+      ],
+      "commonMistakes": [
+        "Flaring elbows excessively.",
+        "Arching lower back off bench."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_straight_arm_pulldown",
+        "ex_lat_pulldown"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_face_pull",
+      "name": "Cable Face Pull",
+      "category": "BACK",
+      "primaryMuscleId": "mg_rear_delts",
+      "secondaryMuscleIds": [
+        "mg_back",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Set rope at upper chest/face height and step back with staggered stance.",
+      "executionSteps": [
+        "Pull rope toward forehead while pulling ends apart.",
+        "Externally rotate hands so thumbs point back.",
+        "Return smoothly keeping shoulders down."
+      ],
+      "commonMistakes": [
+        "Leaning back to move too much weight.",
+        "Pulling elbows down below shoulders."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_reverse_pec_deck",
+        "ex_rear_delt_fly"
+      ],
+      "videoFile": "cable-face-pull.mp4"
+    },
+    {
+      "id": "ex_ohp",
+      "name": "Overhead Press",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_shoulders",
+      "secondaryMuscleIds": [
+        "mg_triceps",
+        "mg_core"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Stand tall with barbell resting on upper chest/front delts and core braced.",
+      "executionSteps": [
+        "Tuck chin slightly and press bar straight overhead.",
+        "Move head gently forward once bar clears forehead.",
+        "Lock out biceps near ears and lower under control."
+      ],
+      "commonMistakes": [
+        "Excessively leaning back into a standing incline press.",
+        "Loose abdominal bracing."
+      ],
+      "suggestedRepMin": 5,
+      "suggestedRepMax": 10,
+      "alternativeIds": [
+        "ex_db_shoulder_press",
+        "ex_machine_shoulder_press",
+        "ex_arnold_press"
+      ],
+      "videoFile": "military-press.mp4"
+    },
+    {
+      "id": "ex_db_shoulder_press",
+      "name": "Seated Dumbbell Shoulder Press",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_shoulders",
+      "secondaryMuscleIds": [
+        "mg_triceps"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Sit upright on a high-back bench with dumbbells held at ear level.",
+      "executionSteps": [
+        "Keep wrists stacked over elbows.",
+        "Press smoothly overhead without banging weights.",
+        "Lower to chin/ear height with control."
+      ],
+      "commonMistakes": [
+        "Arching lower back off pad.",
+        "Dropping elbows directly out to the sides."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_ohp",
+        "ex_arnold_press",
+        "ex_machine_shoulder_press"
+      ],
+      "videoFile": "seated-dumbbell-press.mp4"
+    },
+    {
+      "id": "ex_arnold_press",
+      "name": "Arnold Press",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_shoulders",
+      "secondaryMuscleIds": [
+        "mg_triceps"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Hold dumbbells in front of face with palms facing toward you.",
+      "executionSteps": [
+        "Rotate palms forward as you press smoothly overhead.",
+        "Pause with arms fully extended.",
+        "Reverse the rotation slowly as you lower."
+      ],
+      "commonMistakes": [
+        "Rushing the rotation.",
+        "Using overly heavy weights."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_db_shoulder_press",
+        "ex_ohp"
+      ],
+      "videoFile": "seated-arnold-press.mp4"
+    },
+    {
+      "id": "ex_machine_shoulder_press",
+      "name": "Machine Shoulder Press",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_shoulders",
+      "secondaryMuscleIds": [
+        "mg_triceps"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Adjust seat so handles sit just above shoulder height and brace back on pad.",
+      "executionSteps": [
+        "Press handles straight upward smoothly.",
+        "Lower until slight stretch in deltoids.",
+        "Keep neck relaxed."
+      ],
+      "commonMistakes": [
+        "Shrugging traps at the top.",
+        "Lifting hips off seat."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_db_shoulder_press",
+        "ex_ohp"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_db_lateral_raise",
+      "name": "Dumbbell Lateral Raise",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_shoulders",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Stand tall holding dumbbells at sides with a subtle torso forward lean.",
+      "executionSteps": [
+        "Raise arms outward slightly ahead of torso plane to shoulder height.",
+        "Lead with elbows while keeping wrists neutral.",
+        "Lower slowly over 2 seconds."
+      ],
+      "commonMistakes": [
+        "Swinging hips for momentum.",
+        "Shrugging weight up with upper traps."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_cable_lateral_raise",
+        "ex_machine_lateral_raise"
+      ],
+      "videoFile": "dumbbell-lateral-raise.mp4"
+    },
+    {
+      "id": "ex_cable_lateral_raise",
+      "name": "Cable Lateral Raise",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_shoulders",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Stand sideways to a low pulley holding handle across the body.",
+      "executionSteps": [
+        "Sweep arm smoothly out to shoulder height keeping slight elbow bend.",
+        "Pause briefly at top.",
+        "Lower slowly maintaining tension."
+      ],
+      "commonMistakes": [
+        "Twisting torso during raise.",
+        "Using excessive weight."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_db_lateral_raise",
+        "ex_machine_lateral_raise"
+      ],
+      "videoFile": "two-arm-cable-lateral-raise.mp4"
+    },
+    {
+      "id": "ex_machine_lateral_raise",
+      "name": "Machine Lateral Raise",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_shoulders",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_machine",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Align shoulder joint with machine pivot and place forearms against pads.",
+      "executionSteps": [
+        "Lift elbows upward to shoulder level.",
+        "Control the eccentric return slowly.",
+        "Keep chest tall."
+      ],
+      "commonMistakes": [
+        "Driving shoulders up toward ears.",
+        "Bouncing off weight stack."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_db_lateral_raise",
+        "ex_cable_lateral_raise"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_front_raise",
+      "name": "Dumbbell Front Raise",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_shoulders",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Stand holding dumbbells in front of thighs with palms facing down.",
+      "executionSteps": [
+        "Raise one or both arms forward to shoulder height.",
+        "Keep torso completely still.",
+        "Lower smoothly with control."
+      ],
+      "commonMistakes": [
+        "Swinging lower back backward.",
+        "Raising far above eye level."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_cable_lateral_raise",
+        "ex_arnold_press"
+      ],
+      "videoFile": "dumbbell-front-raise.mp4"
+    },
+    {
+      "id": "ex_rear_delt_fly",
+      "name": "Bent-Over Rear Delt Fly",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_rear_delts",
+      "secondaryMuscleIds": [
+        "mg_back"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Hinge forward at hips holding light dumbbells beneath chest.",
+      "executionSteps": [
+        "Sweep arms outward leading with the backs of hands.",
+        "Squeeze rear delts at the top.",
+        "Lower slowly keeping spine neutral."
+      ],
+      "commonMistakes": [
+        "Standing up during the rep.",
+        "Pulling elbows back like a row."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_reverse_pec_deck",
+        "ex_face_pull"
+      ],
+      "videoFile": "bent-over-dumbbell-reverse-fly.mp4"
+    },
+    {
+      "id": "ex_reverse_pec_deck",
+      "name": "Reverse Pec Deck Fly",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_rear_delts",
+      "secondaryMuscleIds": [
+        "mg_back"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Sit facing pad with chest pressed firmly and hands gripping horizontal handles.",
+      "executionSteps": [
+        "Arc arms outward squeezing rear shoulders.",
+        "Pause slightly behind torso plane.",
+        "Return smoothly without letting stack rest."
+      ],
+      "commonMistakes": [
+        "Using excessive upper trap shrug.",
+        "Jerking torso away from pad."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_rear_delt_fly",
+        "ex_face_pull"
+      ],
+      "videoFile": "machine-reverse-fly.mp4"
+    },
+    {
+      "id": "ex_bb_shrug",
+      "name": "Barbell Shrug",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_back",
+      "secondaryMuscleIds": [
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Stand upright holding barbell in front of thighs with arm-length grip.",
+      "executionSteps": [
+        "Elevate shoulders straight up toward ears.",
+        "Hold peak contraction for one second.",
+        "Lower fully into a controlled stretch."
+      ],
+      "commonMistakes": [
+        "Rolling shoulders in circles.",
+        "Bending elbows to pull bar."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_db_shrug"
+      ],
+      "videoFile": "barbell-shrug.mp4"
+    },
+    {
+      "id": "ex_db_shrug",
+      "name": "Dumbbell Shrug",
+      "category": "SHOULDERS",
+      "primaryMuscleId": "mg_back",
+      "secondaryMuscleIds": [
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Hold heavy dumbbells at your sides standing tall with braced core.",
+      "executionSteps": [
+        "Shrug shoulders directly upward.",
+        "Pause at the top without jutting head forward.",
+        "Lower slowly all the way down."
+      ],
+      "commonMistakes": [
+        "Using knee bounce.",
+        "Forward head tilt."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_bb_shrug"
+      ],
+      "videoFile": "dumbbell-shrug.mp4"
+    },
+    {
+      "id": "ex_bb_curl",
+      "name": "Barbell Bicep Curl",
+      "category": "BICEPS",
+      "primaryMuscleId": "mg_biceps",
+      "secondaryMuscleIds": [
+        "mg_forearms"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Stand tall holding barbell shoulder-width with palms facing forward.",
+      "executionSteps": [
+        "Keep elbows pinned close to sides.",
+        "Curl bar smoothly up toward shoulders.",
+        "Lower under 2-second control to full extension."
+      ],
+      "commonMistakes": [
+        "Swinging hips and lower back.",
+        "Drifting elbows far forward."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_ez_curl",
+        "ex_db_curl",
+        "ex_cable_curl"
+      ],
+      "videoFile": "standing-barbell-curl.mp4"
+    },
+    {
+      "id": "ex_ez_curl",
+      "name": "EZ-Bar Curl",
+      "category": "BICEPS",
+      "primaryMuscleId": "mg_biceps",
+      "secondaryMuscleIds": [
+        "mg_forearms"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Grip the angled camber of an EZ-bar comfortably with elbows tucked.",
+      "executionSteps": [
+        "Curl upward squeezing biceps hard at the top.",
+        "Pause briefly without resting bar on shoulders.",
+        "Lower cleanly to full length."
+      ],
+      "commonMistakes": [
+        "Using shoulder momentum.",
+        "Stopping short of full extension."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_bb_curl",
+        "ex_db_curl",
+        "ex_cable_curl"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_db_curl",
+      "name": "Dumbbell Bicep Curl",
+      "category": "BICEPS",
+      "primaryMuscleId": "mg_biceps",
+      "secondaryMuscleIds": [
+        "mg_forearms"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Stand or sit holding dumbbells at sides with palms forward or neutral.",
+      "executionSteps": [
+        "Curl weights up while keeping upper arms still.",
+        "Supinate palms cleanly as you lift.",
+        "Lower slowly to full arm extension."
+      ],
+      "commonMistakes": [
+        "Heaving torso backward.",
+        "Flaring elbows outward."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_bb_curl",
+        "ex_incline_db_curl",
+        "ex_hammer_curl"
+      ],
+      "videoFile": "alternating-standing-dumbbell-curl.mp4"
+    },
+    {
+      "id": "ex_hammer_curl",
+      "name": "Dumbbell Hammer Curl",
+      "category": "BICEPS",
+      "primaryMuscleId": "mg_biceps",
+      "secondaryMuscleIds": [
+        "mg_forearms"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Hold dumbbells with neutral palms-facing-in grip at your sides.",
+      "executionSteps": [
+        "Curl weights upward keeping wrists straight.",
+        "Squeeze forearms and brachialis at top.",
+        "Lower with control."
+      ],
+      "commonMistakes": [
+        "Swinging dumbbells up.",
+        "Rotating wrists mid-rep."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_rope_hammer_curl",
+        "ex_db_curl"
+      ],
+      "videoFile": "standing-hammer-curl.mp4"
+    },
+    {
+      "id": "ex_incline_db_curl",
+      "name": "Incline Dumbbell Curl",
+      "category": "BICEPS",
+      "primaryMuscleId": "mg_biceps",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Lie back on a 45-degree incline bench letting arms hang straight down.",
+      "executionSteps": [
+        "Curl dumbbells up keeping elbows pointing toward floor.",
+        "Squeeze at peak without lifting upper back.",
+        "Lower fully to feel bicep stretch."
+      ],
+      "commonMistakes": [
+        "Pulling elbows forward during curl.",
+        "Using weight too heavy to control."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_db_curl",
+        "ex_cable_curl"
+      ],
+      "videoFile": "incline-dumbbell-curl.mp4"
+    },
+    {
+      "id": "ex_preacher_curl",
+      "name": "Preacher Curl",
+      "category": "BICEPS",
+      "primaryMuscleId": "mg_biceps",
+      "secondaryMuscleIds": [
+        "mg_forearms"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Seat height adjusted so armpits rest snugly over top edge of pad.",
+      "executionSteps": [
+        "Lower bar carefully keeping upper arms flat on pad.",
+        "Curl up smoothly to vertical forearm position.",
+        "Avoid hyperextending elbow at bottom."
+      ],
+      "commonMistakes": [
+        "Dropping bar rapidly into bottom stretch.",
+        "Lifting elbows off pad."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_concentration_curl",
+        "ex_ez_curl"
+      ],
+      "videoFile": "ez-bar-preacher-curl.mp4"
+    },
+    {
+      "id": "ex_concentration_curl",
+      "name": "Concentration Curl",
+      "category": "BICEPS",
+      "primaryMuscleId": "mg_biceps",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Sit on bench edge leaning slightly forward, bracing elbow against inner thigh.",
+      "executionSteps": [
+        "Curl dumbbell slowly toward shoulder.",
+        "Squeeze firmly for a beat.",
+        "Lower smoothly with full control."
+      ],
+      "commonMistakes": [
+        "Moving torso upward to assist the curl.",
+        "Rushing reps."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_preacher_curl",
+        "ex_db_curl"
+      ],
+      "videoFile": "concentration-curl.mp4"
+    },
+    {
+      "id": "ex_cable_curl",
+      "name": "Cable Bicep Curl",
+      "category": "BICEPS",
+      "primaryMuscleId": "mg_biceps",
+      "secondaryMuscleIds": [
+        "mg_forearms"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Stand facing low pulley holding straight or EZ attachment.",
+      "executionSteps": [
+        "Curl handle upward keeping elbows locked to ribs.",
+        "Pause briefly squeezing peak.",
+        "Lower slowly keeping constant cable tension."
+      ],
+      "commonMistakes": [
+        "Leaning backward to cheat.",
+        "Short range of motion."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_bb_curl",
+        "ex_db_curl"
+      ],
+      "videoFile": "cable-curl.mp4"
+    },
+    {
+      "id": "ex_rope_hammer_curl",
+      "name": "Cable Rope Hammer Curl",
+      "category": "BICEPS",
+      "primaryMuscleId": "mg_biceps",
+      "secondaryMuscleIds": [
+        "mg_forearms"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Attach rope to low pulley and grip with thumbs facing upward.",
+      "executionSteps": [
+        "Curl upward keeping upper arms completely stationary.",
+        "Squeeze at top before lowering.",
+        "Keep wrists neutral."
+      ],
+      "commonMistakes": [
+        "Pulling elbows forward.",
+        "Using hip swing."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_hammer_curl",
+        "ex_cable_curl"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_wrist_curl",
+      "name": "Barbell Wrist Curl",
+      "category": "BICEPS",
+      "primaryMuscleId": "mg_forearms",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Rest forearms along thighs or bench with palms facing upward holding a light bar.",
+      "executionSteps": [
+        "Allow bar to roll slightly down fingers.",
+        "Curl wrists upward squeezing forearms.",
+        "Lower slowly to full stretch."
+      ],
+      "commonMistakes": [
+        "Bouncing wrists quickly.",
+        "Going too heavy."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_hammer_curl"
+      ],
+      "videoFile": "seated-barbell-wrist-curl.mp4"
+    },
+    {
+      "id": "ex_tricep_rope_pushdown",
+      "name": "Tricep Rope Pushdown",
+      "category": "TRICEPS",
+      "primaryMuscleId": "mg_triceps",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Stand tall facing high pulley holding rope ends with elbows pinned to sides.",
+      "executionSteps": [
+        "Extend elbows smoothly downward pulling rope slightly apart at bottom.",
+        "Squeeze triceps firmly.",
+        "Return forearms to slightly above parallel."
+      ],
+      "commonMistakes": [
+        "Flaring elbows forward and back.",
+        "Using torso weight to push down."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_tricep_bar_pushdown",
+        "ex_overhead_cable_tricep"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_tricep_bar_pushdown",
+      "name": "Tricep Bar Pushdown",
+      "category": "TRICEPS",
+      "primaryMuscleId": "mg_triceps",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Grip straight or V-bar at high pulley with shoulders down and back.",
+      "executionSteps": [
+        "Press bar down to full elbow lockout.",
+        "Control back upward stopping around elbow crease.",
+        "Keep upper arms glued to torso."
+      ],
+      "commonMistakes": [
+        "Hunching forward over the bar.",
+        "Partial range of motion."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_tricep_rope_pushdown",
+        "ex_close_grip_bench"
+      ],
+      "videoFile": "cable-tricep-extension-with-v-bar.mp4"
+    },
+    {
+      "id": "ex_overhead_cable_tricep",
+      "name": "Overhead Cable Tricep Extension",
+      "category": "TRICEPS",
+      "primaryMuscleId": "mg_triceps",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Face away from pulley holding rope overhead with elbows bent behind head.",
+      "executionSteps": [
+        "Extend forearms forward and upward until arms straighten.",
+        "Pause briefly squeezing long head.",
+        "Lower smoothly until deep controlled stretch."
+      ],
+      "commonMistakes": [
+        "Flaring elbows wildly outward.",
+        "Arching lower back."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_overhead_db_tricep",
+        "ex_skull_crusher"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_overhead_db_tricep",
+      "name": "Overhead Dumbbell Tricep Extension",
+      "category": "TRICEPS",
+      "primaryMuscleId": "mg_triceps",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Sit or stand holding one dumbbell overhead with both hands cupping inner plate.",
+      "executionSteps": [
+        "Lower dumbbell smoothly behind head keeping elbows pointed up.",
+        "Press back straight overhead to lockout.",
+        "Keep ribs down and core braced."
+      ],
+      "commonMistakes": [
+        "Excessive rib flare.",
+        "Stopping halfway down."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_overhead_cable_tricep",
+        "ex_skull_crusher"
+      ],
+      "videoFile": "two-arm-dumbbell-extension.mp4"
+    },
+    {
+      "id": "ex_skull_crusher",
+      "name": "EZ-Bar Skull Crusher",
+      "category": "TRICEPS",
+      "primaryMuscleId": "mg_triceps",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Lie flat holding EZ-bar directly over chest/shoulders with narrow grip.",
+      "executionSteps": [
+        "Bend elbows lowering bar toward forehead or slightly behind head.",
+        "Keep upper arms angled stably.",
+        "Extend arms smoothly back to start."
+      ],
+      "commonMistakes": [
+        "Letting elbows drift out sideways.",
+        "Dropping bar rapidly."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_overhead_cable_tricep",
+        "ex_close_grip_bench"
+      ],
+      "videoFile": "ez-bar-skullcrusher.mp4"
+    },
+    {
+      "id": "ex_close_grip_bench",
+      "name": "Close-Grip Barbell Bench Press",
+      "category": "TRICEPS",
+      "primaryMuscleId": "mg_triceps",
+      "secondaryMuscleIds": [
+        "mg_chest",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Lie on flat bench gripping barbell roughly shoulder-width apart.",
+      "executionSteps": [
+        "Lower bar to lower chest keeping elbows tucked close.",
+        "Press smoothly upward emphasizing elbow extension.",
+        "Keep wrists neutral."
+      ],
+      "commonMistakes": [
+        "Gripping hands too close causing wrist pain.",
+        "Flaring elbows outward."
+      ],
+      "suggestedRepMin": 6,
+      "suggestedRepMax": 10,
+      "alternativeIds": [
+        "ex_bb_bench",
+        "ex_tricep_dip",
+        "ex_skull_crusher"
+      ],
+      "videoFile": "close-grip-bench-press.mp4"
+    },
+    {
+      "id": "ex_tricep_dip",
+      "name": "Parallel Bar Dip (Triceps Upright)",
+      "category": "TRICEPS",
+      "primaryMuscleId": "mg_triceps",
+      "secondaryMuscleIds": [
+        "mg_chest",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "BODYWEIGHT",
+      "startingPosition": "Hold yourself upright on parallel bars with core tight.",
+      "executionSteps": [
+        "Lower body vertically keeping elbows close to torso.",
+        "Descend until upper arms reach roughly parallel.",
+        "Press smoothly back to lockout."
+      ],
+      "commonMistakes": [
+        "Shrugging shoulders toward ears.",
+        "Bouncing at bottom."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_chest_dip",
+        "ex_close_grip_bench"
+      ],
+      "videoFile": "weighted-tricep-dips.mp4"
+    },
+    {
+      "id": "ex_db_kickback",
+      "name": "Dumbbell Tricep Kickback",
+      "category": "TRICEPS",
+      "primaryMuscleId": "mg_triceps",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Hinge forward or brace one arm on bench keeping upper arm parallel to floor.",
+      "executionSteps": [
+        "Extend forearm backward until arm is completely straight.",
+        "Squeeze tricep for a beat.",
+        "Return smoothly keeping elbow high."
+      ],
+      "commonMistakes": [
+        "Swinging upper arm down.",
+        "Using too heavy a dumbbell."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_tricep_rope_pushdown",
+        "ex_tricep_bar_pushdown"
+      ],
+      "videoFile": "tricep-kickback.mp4"
+    },
+    {
+      "id": "ex_diamond_push_up",
+      "name": "Diamond Push-Up",
+      "category": "TRICEPS",
+      "primaryMuscleId": "mg_triceps",
+      "secondaryMuscleIds": [
+        "mg_chest",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "BODYWEIGHT",
+      "startingPosition": "Place hands beneath chest with thumbs and index fingers forming a diamond.",
+      "executionSteps": [
+        "Keep body straight and elbows tracking backward.",
+        "Lower chest toward hands.",
+        "Press up fully engaging triceps."
+      ],
+      "commonMistakes": [
+        "Hips sagging.",
+        "Elbows flaring out."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_push_up",
+        "ex_tricep_dip"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_bb_squat",
+      "name": "Barbell Squat",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_quads",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_hamstrings",
+        "mg_core"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Rest barbell across upper back traps, stance shoulder-width, toes turned slightly out.",
+      "executionSteps": [
+        "Brace core deeply and descend by breaking hips and knees together.",
+        "Squat to parallel or below keeping heels flat.",
+        "Drive evenly through midfoot back to standing."
+      ],
+      "commonMistakes": [
+        "Knees collapsing inward.",
+        "Rounding lower back at bottom.",
+        "Heels lifting off floor."
+      ],
+      "suggestedRepMin": 5,
+      "suggestedRepMax": 10,
+      "alternativeIds": [
+        "ex_front_squat",
+        "ex_leg_press",
+        "ex_goblet_squat"
+      ],
+      "videoFile": "barbell-back-squat.mp4"
+    },
+    {
+      "id": "ex_front_squat",
+      "name": "Barbell Front Squat",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_quads",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_core"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Balance bar across front delts with clean-rack or crossed-arm grip and high elbows.",
+      "executionSteps": [
+        "Keep torso upright descending straight between knees.",
+        "Hit comfortable depth keeping elbows elevated.",
+        "Stand tall pushing through whole foot."
+      ],
+      "commonMistakes": [
+        "Elbows dropping causing bar to roll forward.",
+        "Leaning torso forward."
+      ],
+      "suggestedRepMin": 6,
+      "suggestedRepMax": 10,
+      "alternativeIds": [
+        "ex_bb_squat",
+        "ex_goblet_squat",
+        "ex_hack_squat"
+      ],
+      "videoFile": "front-squat.mp4"
+    },
+    {
+      "id": "ex_goblet_squat",
+      "name": "Goblet Squat",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_quads",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_core"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Hold one dumbbell or kettlebell vertically against upper chest.",
+      "executionSteps": [
+        "Keep chest proud and elbows inside knees as you descend.",
+        "Reach depth with heels planted.",
+        "Stand up squeezing quads and glutes."
+      ],
+      "commonMistakes": [
+        "Rounding upper back forward.",
+        "Rising onto toes."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_bb_squat",
+        "ex_kb_goblet_squat",
+        "ex_leg_press"
+      ],
+      "videoFile": "dumbbell-goblet-squat.mp4"
+    },
+    {
+      "id": "ex_leg_press",
+      "name": "Leg Press",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_quads",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_hamstrings"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Sit firmly against backrest with feet shoulder-width near center of sled.",
+      "executionSteps": [
+        "Release safeties and lower sled until knees reach roughly 90 degrees or deeper without hips lifting.",
+        "Press firmly back up stopping just short of harsh knee snap.",
+        "Keep lower back glued to pad."
+      ],
+      "commonMistakes": [
+        "Allowing tailbone to curl off seat.",
+        "Forcefully hyperextending knees."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_bb_squat",
+        "ex_hack_squat",
+        "ex_goblet_squat"
+      ],
+      "videoFile": "leg-press.mp4"
+    },
+    {
+      "id": "ex_hack_squat",
+      "name": "Hack Squat Machine",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_quads",
+      "secondaryMuscleIds": [
+        "mg_glutes"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Rest shoulders beneath pads and plant back squarely against angled sled.",
+      "executionSteps": [
+        "Descend slowly to full controlled knee bend.",
+        "Drive up smoothly through flat feet.",
+        "Keep knees aligned over toes."
+      ],
+      "commonMistakes": [
+        "Heels rising off platform.",
+        "Short shallow reps."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_leg_press",
+        "ex_bb_squat",
+        "ex_front_squat"
+      ],
+      "videoFile": "machine-hack-squat.mp4"
+    },
+    {
+      "id": "ex_bulgarian_split_squat",
+      "name": "Bulgarian Split Squat",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_quads",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_hamstrings"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Elevate rear foot laces on bench behind you holding dumbbells at sides.",
+      "executionSteps": [
+        "Lower back knee smoothly toward the floor.",
+        "Keep front foot firmly planted with slight torso lean.",
+        "Drive upward through front midfoot."
+      ],
+      "commonMistakes": [
+        "Front knee caving inward.",
+        "Stance too narrow causing balance wobble."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_db_lunge",
+        "ex_reverse_lunge",
+        "ex_leg_press"
+      ],
+      "videoFile": "bulgarian-split-squat.mp4"
+    },
+    {
+      "id": "ex_db_lunge",
+      "name": "Dumbbell Walking Lunge",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_quads",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_hamstrings"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Stand holding dumbbells at sides with tall posture.",
+      "executionSteps": [
+        "Step forward lowering hips until both knees form ~90 degree angles.",
+        "Push smoothly through front foot into next step.",
+        "Keep torso braced."
+      ],
+      "commonMistakes": [
+        "Slamming back knee into the floor.",
+        "Short choppy strides."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_reverse_lunge",
+        "ex_bulgarian_split_squat"
+      ],
+      "videoFile": "dumbbell-walking-lunge.mp4"
+    },
+    {
+      "id": "ex_reverse_lunge",
+      "name": "Dumbbell Reverse Lunge",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_quads",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_hamstrings"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Stand holding dumbbells at sides with feet hip-width apart.",
+      "executionSteps": [
+        "Step one foot straight backward and lower knee softly.",
+        "Drive through front heel back to standing.",
+        "Alternate legs cleanly."
+      ],
+      "commonMistakes": [
+        "Leaning sideways off balance.",
+        "Dropping torso excessively."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_db_lunge",
+        "ex_bulgarian_split_squat"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_leg_extension",
+      "name": "Leg Extension",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_quads",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_machine",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Align knees with machine pivot and position shin pad right above ankles.",
+      "executionSteps": [
+        "Extend legs upward smoothly to straight lockout.",
+        "Pause briefly squeezing quads.",
+        "Lower slowly keeping hips seated."
+      ],
+      "commonMistakes": [
+        "Swinging weight up with hip lift.",
+        "Letting pad slam down."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_goblet_squat",
+        "ex_hack_squat"
+      ],
+      "videoFile": "leg-extension.mp4"
+    },
+    {
+      "id": "ex_bb_deadlift",
+      "name": "Barbell Deadlift",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_hamstrings",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_back",
+        "mg_core"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Stand with midfoot under bar, hinge down grasping just outside knees, chest up.",
+      "executionSteps": [
+        "Take slack out of the bar and brace core firmly.",
+        "Push floor away with legs keeping bar gliding against shins/thighs.",
+        "Lock out standing tall squeezing glutes, then hinge down cleanly."
+      ],
+      "commonMistakes": [
+        "Rounding lower back off the floor.",
+        "Bar drifting forward away from shins.",
+        "Hyperextending back at top."
+      ],
+      "suggestedRepMin": 3,
+      "suggestedRepMax": 8,
+      "alternativeIds": [
+        "ex_rdl",
+        "ex_trap_bar_deadlift",
+        "ex_db_rdl"
+      ],
+      "videoFile": "deadlifts.mp4"
+    },
+    {
+      "id": "ex_trap_bar_deadlift",
+      "name": "Trap Bar Deadlift",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_quads",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_hamstrings",
+        "mg_back"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Step inside hexagonal bar with feet hip-width and grip neutral handles.",
+      "executionSteps": [
+        "Lower hips, keep chest tall, and brace torso.",
+        "Drive straight up pushing evenly through floor.",
+        "Stand tall then lower under control."
+      ],
+      "commonMistakes": [
+        "Dropping hips too low turning it entirely into a squat.",
+        "Jerking handles."
+      ],
+      "suggestedRepMin": 5,
+      "suggestedRepMax": 10,
+      "alternativeIds": [
+        "ex_bb_deadlift",
+        "ex_rdl"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_rdl",
+      "name": "Barbell Romanian Deadlift",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_hamstrings",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_back"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Hold barbell at thighs standing tall with soft unlocked knees.",
+      "executionSteps": [
+        "Push hips straight backward keeping bar grazing thighs.",
+        "Descend until strong hamstring stretch (usually mid-shin).",
+        "Drive hips forward back to tall standing."
+      ],
+      "commonMistakes": [
+        "Squatting down instead of hinging hips.",
+        "Rounding upper and lower back."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_db_rdl",
+        "ex_lying_leg_curl",
+        "ex_bb_deadlift"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_db_rdl",
+      "name": "Dumbbell Romanian Deadlift",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_hamstrings",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_back"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Hold dumbbells in front of thighs with shoulders pulled back.",
+      "executionSteps": [
+        "Hinge hips back while sliding weights close to legs.",
+        "Pause at stretch below knees.",
+        "Contract glutes and hamstrings to stand tall."
+      ],
+      "commonMistakes": [
+        "Holding dumbbells too far in front of shins.",
+        "Looking straight up."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_rdl",
+        "ex_seated_leg_curl"
+      ],
+      "videoFile": "dumbbell-romanian-deadlift.mp4"
+    },
+    {
+      "id": "ex_lying_leg_curl",
+      "name": "Lying Leg Curl",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_hamstrings",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_machine",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Lie face down with knee joint aligned to pivot and pad behind lower calves.",
+      "executionSteps": [
+        "Curl heels smoothly toward glutes keeping hips flat.",
+        "Hold peak squeeze briefly.",
+        "Lower under 2-second control."
+      ],
+      "commonMistakes": [
+        "Lifting hips off bench.",
+        "Using momentum."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_seated_leg_curl",
+        "ex_db_rdl"
+      ],
+      "videoFile": "leg-curl.mp4"
+    },
+    {
+      "id": "ex_seated_leg_curl",
+      "name": "Seated Leg Curl",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_hamstrings",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_machine",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Lock lap pad snugly over thighs with roller pad positioned above heels.",
+      "executionSteps": [
+        "Pull heels down and beneath seat in smooth arc.",
+        "Pause briefly at peak contraction.",
+        "Control upward return fully."
+      ],
+      "commonMistakes": [
+        "Partial range of motion.",
+        "Slamming weight stack."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_lying_leg_curl",
+        "ex_rdl"
+      ],
+      "videoFile": "seated-leg-curl.mp4"
+    },
+    {
+      "id": "ex_standing_calf_raise",
+      "name": "Standing Calf Raise",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_calves",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_machine",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Place balls of feet on platform with shoulders under pads and straight knees.",
+      "executionSteps": [
+        "Lower heels slowly into a deep stretch for 1 second.",
+        "Press smoothly high onto toes.",
+        "Pause briefly at top before descending."
+      ],
+      "commonMistakes": [
+        "Bouncing rapidly through reps.",
+        "Cutting off bottom stretch."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_seated_calf_raise"
+      ],
+      "videoFile": "standing-machine-calf-raise.mp4"
+    },
+    {
+      "id": "ex_seated_calf_raise",
+      "name": "Seated Calf Raise",
+      "category": "LEGS",
+      "primaryMuscleId": "mg_calves",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_machine",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Sit with knees snug beneath pads and toes anchored on platform edge.",
+      "executionSteps": [
+        "Lower heels down fully into a deep stretch.",
+        "Drive toes straight up squeezing calves.",
+        "Pause cleanly at top."
+      ],
+      "commonMistakes": [
+        "Bouncing weight.",
+        "Rushing tempo."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_standing_calf_raise"
+      ],
+      "videoFile": "seated-calf-raise.mp4"
+    },
+    {
+      "id": "ex_bb_hip_thrust",
+      "name": "Barbell Hip Thrust",
+      "category": "GLUTES",
+      "primaryMuscleId": "mg_glutes",
+      "secondaryMuscleIds": [
+        "mg_hamstrings",
+        "mg_core"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Rest upper back against flat bench edge with padded bar across hip crease.",
+      "executionSteps": [
+        "Plant feet flat so shins stay vertical at top.",
+        "Drive hips up squeezing glutes hard at lockout.",
+        "Keep chin tucked and ribs stacked."
+      ],
+      "commonMistakes": [
+        "Hyperextending lower back instead of locking hips.",
+        "Feet placed too far forward."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_db_hip_thrust",
+        "ex_glute_bridge",
+        "ex_cable_kickback"
+      ],
+      "videoFile": "barbell-hip-thrust.mp4"
+    },
+    {
+      "id": "ex_db_hip_thrust",
+      "name": "Dumbbell Hip Thrust",
+      "category": "GLUTES",
+      "primaryMuscleId": "mg_glutes",
+      "secondaryMuscleIds": [
+        "mg_hamstrings",
+        "mg_core"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Rest upper back on bench with a heavy dumbbell stabilized across hips.",
+      "executionSteps": [
+        "Press heels down and extend hips straight upward.",
+        "Pause 1 second squeezing glutes.",
+        "Lower smoothly with control."
+      ],
+      "commonMistakes": [
+        "Arching lower back at peak.",
+        "Letting knees cave in."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_bb_hip_thrust",
+        "ex_glute_bridge"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_glute_bridge",
+      "name": "Bodyweight Glute Bridge",
+      "category": "GLUTES",
+      "primaryMuscleId": "mg_glutes",
+      "secondaryMuscleIds": [
+        "mg_hamstrings",
+        "mg_core"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "BODYWEIGHT",
+      "startingPosition": "Lie on floor knees bent and feet flat hip-width apart.",
+      "executionSteps": [
+        "Press evenly through heels lifting hips until straight line from knees to shoulders.",
+        "Squeeze glutes at top.",
+        "Lower hips gently without relaxing completely."
+      ],
+      "commonMistakes": [
+        "Overarching lower back.",
+        "Pushing onto toes."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_db_hip_thrust",
+        "ex_bb_hip_thrust"
+      ],
+      "videoFile": "bodyweight-glute-bridge.mp4"
+    },
+    {
+      "id": "ex_cable_kickback",
+      "name": "Cable Glute Kickback",
+      "category": "GLUTES",
+      "primaryMuscleId": "mg_glutes",
+      "secondaryMuscleIds": [
+        "mg_hamstrings"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Attach ankle cuff to low pulley and brace hands on machine frame.",
+      "executionSteps": [
+        "Keeping torso still, sweep leg backward and slightly outward.",
+        "Squeeze glute cleanly at extension.",
+        "Return slowly without swinging."
+      ],
+      "commonMistakes": [
+        "Arching lower back to kick higher.",
+        "Rotating hips open."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_hip_abduction",
+        "ex_glute_bridge"
+      ],
+      "videoFile": "cable-glute-kickback.mp4"
+    },
+    {
+      "id": "ex_hip_abduction",
+      "name": "Seated Hip Abduction Machine",
+      "category": "GLUTES",
+      "primaryMuscleId": "mg_glutes",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_machine",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Sit upright with outer knees pressed gently against pads.",
+      "executionSteps": [
+        "Press thighs outward smoothly squeezing outer glutes.",
+        "Pause briefly at peak opening.",
+        "Return slowly maintaining tension."
+      ],
+      "commonMistakes": [
+        "Bouncing legs inward.",
+        "Leaning wildly off pad."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_band_lateral_walk",
+        "ex_cable_kickback"
+      ],
+      "videoFile": "hip-abduction-machine.mp4"
+    },
+    {
+      "id": "ex_band_lateral_walk",
+      "name": "Banded Lateral Walk",
+      "category": "GLUTES",
+      "primaryMuscleId": "mg_glutes",
+      "secondaryMuscleIds": [
+        "mg_quads"
+      ],
+      "equipmentId": "eq_band",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Place mini-band around lower legs or just above knees in a quarter-squat stance.",
+      "executionSteps": [
+        "Step sideways maintaining steady hip height and band tension.",
+        "Control trailing foot step without letting knees collapse.",
+        "Switch directions evenly."
+      ],
+      "commonMistakes": [
+        "Standing tall mid-step.",
+        "Feet dragging together removing tension."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_hip_abduction",
+        "ex_glute_bridge"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_step_up",
+      "name": "Dumbbell Step-Up",
+      "category": "GLUTES",
+      "primaryMuscleId": "mg_glutes",
+      "secondaryMuscleIds": [
+        "mg_quads",
+        "mg_hamstrings"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Hold dumbbells at sides facing a knee-height box or bench.",
+      "executionSteps": [
+        "Place entire working foot on box.",
+        "Drive straight up through top heel minimizing push-off from floor.",
+        "Lower slowly back to ground."
+      ],
+      "commonMistakes": [
+        "Bouncing strongly off the back foot.",
+        "Leaning sideways."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_bulgarian_split_squat",
+        "ex_reverse_lunge"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_sumo_deadlift",
+      "name": "Sumo Barbell Deadlift",
+      "category": "GLUTES",
+      "primaryMuscleId": "mg_glutes",
+      "secondaryMuscleIds": [
+        "mg_quads",
+        "mg_hamstrings",
+        "mg_back"
+      ],
+      "equipmentId": "eq_barbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Take wide stance with toes angled out, hands gripping bar inside knees.",
+      "executionSteps": [
+        "Drop hips closer to bar, keep chest upright, and push knees out.",
+        "Drive floor apart to stand tall.",
+        "Lower smoothly under control."
+      ],
+      "commonMistakes": [
+        "Hips shooting up early.",
+        "Knees buckling inward."
+      ],
+      "suggestedRepMin": 5,
+      "suggestedRepMax": 8,
+      "alternativeIds": [
+        "ex_bb_deadlift",
+        "ex_rdl"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_plank",
+      "name": "Plank",
+      "category": "CORE",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [
+        "mg_shoulders",
+        "mg_glutes"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "ISOMETRIC",
+      "startingPosition": "Rest forearms directly beneath shoulders with legs extended straight back.",
+      "executionSteps": [
+        "Squeeze glutes and brace abs pulling belly button gently inward.",
+        "Keep straight neutral line from head through heels.",
+        "Breathe steadily for the target duration."
+      ],
+      "commonMistakes": [
+        "Hips sagging toward floor.",
+        "Piking hips up toward ceiling."
+      ],
+      "suggestedRepMin": 30,
+      "suggestedRepMax": 60,
+      "alternativeIds": [
+        "ex_dead_bug",
+        "ex_ab_wheel"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_side_plank",
+      "name": "Side Plank",
+      "category": "CORE",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [
+        "mg_shoulders",
+        "mg_glutes"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "ISOMETRIC",
+      "startingPosition": "Lie on side supported by elbow aligned under shoulder and stacked feet.",
+      "executionSteps": [
+        "Lift hips into a clean straight lateral line.",
+        "Hold bracing obliques and glutes.",
+        "Switch sides symmetrically."
+      ],
+      "commonMistakes": [
+        "Letting hips sag downward.",
+        "Rolling chest forward."
+      ],
+      "suggestedRepMin": 30,
+      "suggestedRepMax": 60,
+      "alternativeIds": [
+        "ex_plank",
+        "ex_pallof_press"
+      ],
+      "videoFile": "side-plank-with-hip-dip.mp4"
+    },
+    {
+      "id": "ex_hanging_leg_raise",
+      "name": "Hanging Leg Raise",
+      "category": "CORE",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Hang from pull-up bar with shoulders actively packed and core steady.",
+      "executionSteps": [
+        "Curl pelvis upward raising straight or bent knees toward chest.",
+        "Control body sway cleanly.",
+        "Lower slowly back to hang."
+      ],
+      "commonMistakes": [
+        "Swinging legs wildly with momentum.",
+        "Only bending hips without curling pelvis."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_cable_crunch",
+        "ex_reverse_crunch"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_cable_crunch",
+      "name": "Cable Kneeling Crunch",
+      "category": "CORE",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Kneel facing high pulley holding rope ends beside temples.",
+      "executionSteps": [
+        "Lock hips stationary and curl ribcage smoothly down toward pelvis.",
+        "Exhale forcefully squeezing abs.",
+        "Extend spine smoothly back to tall kneel."
+      ],
+      "commonMistakes": [
+        "Sitting hips back toward heels.",
+        "Pulling rope down with arms."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_hanging_leg_raise",
+        "ex_crunch"
+      ],
+      "videoFile": "cable-crunch.mp4"
+    },
+    {
+      "id": "ex_ab_wheel",
+      "name": "Ab Wheel Rollout",
+      "category": "CORE",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [
+        "mg_lats",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_other",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Kneel on mat holding ab wheel beneath shoulders with tucked pelvis.",
+      "executionSteps": [
+        "Brace abs and roll forward keeping back neutral.",
+        "Stop before lower back arches.",
+        "Pull smoothly back using abdominal contraction."
+      ],
+      "commonMistakes": [
+        "Lower back sagging on extension.",
+        "Sitting hips back first on return."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_plank",
+        "ex_dead_bug"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_crunch",
+      "name": "Floor Crunch",
+      "category": "CORE",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Lie on back with knees bent, feet flat, fingertips light behind ears.",
+      "executionSteps": [
+        "Curl upper torso smoothly off floor shortening space between ribs and pelvis.",
+        "Pause at top exhaling.",
+        "Lower shoulders softly without pulling neck."
+      ],
+      "commonMistakes": [
+        "Yanking on neck with interlocked fingers.",
+        "Full sit-up momentum."
+      ],
+      "suggestedRepMin": 15,
+      "suggestedRepMax": 25,
+      "alternativeIds": [
+        "ex_cable_crunch",
+        "ex_reverse_crunch"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_reverse_crunch",
+      "name": "Reverse Crunch",
+      "category": "CORE",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Lie flat with knees bent at 90 degrees and arms braced at sides.",
+      "executionSteps": [
+        "Curl tailbone smoothly off the floor bringing knees toward forehead.",
+        "Pause at peak.",
+        "Lower back down slowly vertebra by vertebra."
+      ],
+      "commonMistakes": [
+        "Throwing legs overhead with momentum.",
+        "Arching lower back on descent."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_hanging_leg_raise",
+        "ex_dead_bug"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_dead_bug",
+      "name": "Dead Bug",
+      "category": "CORE",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Lie flat on back with arms vertical and knees bent over hips.",
+      "executionSteps": [
+        "Press lower back gently flat against the floor.",
+        "Extend opposite arm and leg slowly hovering near ground.",
+        "Return to center and alternate."
+      ],
+      "commonMistakes": [
+        "Letting lower back arch off floor.",
+        "Moving too fast."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_plank",
+        "ex_ab_wheel"
+      ],
+      "videoFile": "dead-bug.mp4"
+    },
+    {
+      "id": "ex_russian_twist",
+      "name": "Russian Twist",
+      "category": "CORE",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Sit with knees bent, lean back slightly with neutral spine, hands clasped.",
+      "executionSteps": [
+        "Rotate ribcage cleanly side to side keeping hips still.",
+        "Touch side lightly and reverse.",
+        "Control tempo throughout."
+      ],
+      "commonMistakes": [
+        "Rounding upper back heavily.",
+        "Swinging only arms without rotating torso."
+      ],
+      "suggestedRepMin": 16,
+      "suggestedRepMax": 24,
+      "alternativeIds": [
+        "ex_pallof_press",
+        "ex_side_plank"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_pallof_press",
+      "name": "Cable Pallof Press",
+      "category": "CORE",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_cable",
+      "exerciseType": "ISOMETRIC",
+      "startingPosition": "Stand sideways to chest-height pulley holding handle directly at sternum.",
+      "executionSteps": [
+        "Press arms straight forward resisting rotational pull.",
+        "Hold for 2 seconds keeping shoulders square.",
+        "Return handle smoothly to chest."
+      ],
+      "commonMistakes": [
+        "Allowing cable to twist torso.",
+        "Shrugging shoulders."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_side_plank",
+        "ex_plank"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_kb_swing",
+      "name": "Kettlebell Swing",
+      "category": "FULL_BODY",
+      "primaryMuscleId": "mg_full_body",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_hamstrings",
+        "mg_core"
+      ],
+      "equipmentId": "eq_kettlebell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Stand feet wider than shoulders with kettlebell a foot ahead on floor.",
+      "executionSteps": [
+        "Hinge back and hike kettlebell sharply between legs.",
+        "Snap hips explosively forward propelling bell to chest height.",
+        "Let arms stay relaxed and hinge smoothly on downswing."
+      ],
+      "commonMistakes": [
+        "Squatting down instead of hinging.",
+        "Using shoulders to lift bell."
+      ],
+      "suggestedRepMin": 12,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_rdl",
+        "ex_kb_goblet_squat"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_kb_goblet_squat",
+      "name": "Kettlebell Goblet Squat",
+      "category": "FULL_BODY",
+      "primaryMuscleId": "mg_full_body",
+      "secondaryMuscleIds": [
+        "mg_quads",
+        "mg_glutes",
+        "mg_core"
+      ],
+      "equipmentId": "eq_kettlebell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Hold kettlebell by horns tight to upper chest standing tall.",
+      "executionSteps": [
+        "Lower smoothly into deep squat keeping chest lifted.",
+        "Push elbows gently against inner knees.",
+        "Drive upward to tall stance."
+      ],
+      "commonMistakes": [
+        "Heels popping up.",
+        "Chest falling forward."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_goblet_squat",
+        "ex_bb_squat"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_kb_clean_press",
+      "name": "Kettlebell Clean and Press",
+      "category": "FULL_BODY",
+      "primaryMuscleId": "mg_full_body",
+      "secondaryMuscleIds": [
+        "mg_shoulders",
+        "mg_glutes",
+        "mg_core"
+      ],
+      "equipmentId": "eq_kettlebell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Stand over kettlebell with athletic hinge posture.",
+      "executionSteps": [
+        "Hike bell and snap hips pulling it cleanly into front-rack position.",
+        "Brace core and press bell straight overhead.",
+        "Return softly to rack then hinge down."
+      ],
+      "commonMistakes": [
+        "Letting bell flop harshly onto forearm.",
+        "Arching lower back on press."
+      ],
+      "suggestedRepMin": 6,
+      "suggestedRepMax": 10,
+      "alternativeIds": [
+        "ex_db_thruster",
+        "ex_ohp"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_db_thruster",
+      "name": "Dumbbell Thruster",
+      "category": "FULL_BODY",
+      "primaryMuscleId": "mg_full_body",
+      "secondaryMuscleIds": [
+        "mg_quads",
+        "mg_shoulders",
+        "mg_glutes"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Hold dumbbells racked at shoulders feet shoulder-width apart.",
+      "executionSteps": [
+        "Descend cleanly into full squat.",
+        "Drive powerfully upward using leg momentum to press dumbbells overhead.",
+        "Lower smoothly directly into next squat."
+      ],
+      "commonMistakes": [
+        "Pressing early before hips extend.",
+        "Loose midline at bottom."
+      ],
+      "suggestedRepMin": 8,
+      "suggestedRepMax": 12,
+      "alternativeIds": [
+        "ex_kb_clean_press",
+        "ex_goblet_squat"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_farmers_walk",
+      "name": "Dumbbell Farmer's Carry",
+      "category": "FULL_BODY",
+      "primaryMuscleId": "mg_full_body",
+      "secondaryMuscleIds": [
+        "mg_forearms",
+        "mg_core",
+        "mg_back"
+      ],
+      "equipmentId": "eq_dumbbell",
+      "exerciseType": "COMPOUND",
+      "startingPosition": "Stand tall holding heavy dumbbells firmly at sides with shoulders packed.",
+      "executionSteps": [
+        "Walk steady measured steps keeping torso upright.",
+        "Prevent lateral swaying or shrugging.",
+        "Set weights down safely with hip hinge."
+      ],
+      "commonMistakes": [
+        "Hunching forward.",
+        "Short choppy bouncing gait."
+      ],
+      "suggestedRepMin": 30,
+      "suggestedRepMax": 60,
+      "alternativeIds": [
+        "ex_bb_shrug",
+        "ex_plank"
+      ],
+      "videoFile": "farmers-walk.mp4"
+    },
+    {
+      "id": "ex_burpee",
+      "name": "Burpee",
+      "category": "FULL_BODY",
+      "primaryMuscleId": "mg_full_body",
+      "secondaryMuscleIds": [
+        "mg_chest",
+        "mg_quads",
+        "mg_core"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "BODYWEIGHT",
+      "startingPosition": "Stand tall feet shoulder-width apart.",
+      "executionSteps": [
+        "Drop hands to floor and step or jump back into plank.",
+        "Lower chest to floor then press up.",
+        "Snap feet forward and stand/jump cleanly."
+      ],
+      "commonMistakes": [
+        "Sagging lower back in plank.",
+        "Holding breath."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 15,
+      "alternativeIds": [
+        "ex_mountain_climber",
+        "ex_push_up"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_battle_ropes",
+      "name": "Battle Rope Waves",
+      "category": "FULL_BODY",
+      "primaryMuscleId": "mg_full_body",
+      "secondaryMuscleIds": [
+        "mg_shoulders",
+        "mg_core"
+      ],
+      "equipmentId": "eq_other",
+      "exerciseType": "CARDIO",
+      "startingPosition": "Hold rope ends in athletic quarter-squat stance with braced core.",
+      "executionSteps": [
+        "Create rapid alternating waves using shoulders and hips.",
+        "Maintain steady rhythmic breathing.",
+        "Keep knees soft throughout."
+      ],
+      "commonMistakes": [
+        "Standing straight up.",
+        "Flailing torso backward."
+      ],
+      "suggestedRepMin": 30,
+      "suggestedRepMax": 60,
+      "alternativeIds": [
+        "ex_burpee",
+        "ex_rowing_machine"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_band_pull_apart",
+      "name": "Resistance Band Pull-Apart",
+      "category": "FULL_BODY",
+      "primaryMuscleId": "mg_rear_delts",
+      "secondaryMuscleIds": [
+        "mg_back",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_band",
+      "exerciseType": "ISOLATION",
+      "startingPosition": "Hold resistance band straight ahead at shoulder height with palms down.",
+      "executionSteps": [
+        "Pull hands outward stretching band across chest.",
+        "Squeeze shoulder blades together without shrugging.",
+        "Return slowly maintaining band tension."
+      ],
+      "commonMistakes": [
+        "Arching lower back.",
+        "Dropping arms low."
+      ],
+      "suggestedRepMin": 15,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_face_pull",
+        "ex_reverse_pec_deck"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_mountain_climber",
+      "name": "Mountain Climber",
+      "category": "FULL_BODY",
+      "primaryMuscleId": "mg_core",
+      "secondaryMuscleIds": [
+        "mg_shoulders",
+        "mg_quads"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "CARDIO",
+      "startingPosition": "Start in straight high-plank position hands under shoulders.",
+      "executionSteps": [
+        "Drive one knee smoothly toward chest keeping hips low.",
+        "Alternate legs cleanly at controlled pace.",
+        "Keep shoulders stacked over wrists."
+      ],
+      "commonMistakes": [
+        "Bouncing hips high in the air.",
+        "Swaying shoulders back."
+      ],
+      "suggestedRepMin": 20,
+      "suggestedRepMax": 40,
+      "alternativeIds": [
+        "ex_burpee",
+        "ex_plank"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_treadmill_run",
+      "name": "Treadmill Run",
+      "category": "CARDIO",
+      "primaryMuscleId": "mg_cardio",
+      "secondaryMuscleIds": [
+        "mg_quads",
+        "mg_calves",
+        "mg_hamstrings"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "CARDIO",
+      "startingPosition": "Step onto side rails, clip safety key, and set warm-up pace.",
+      "executionSteps": [
+        "Maintain upright posture with relaxed swinging arms.",
+        "Land softly midfoot underneath center of mass.",
+        "Cool down gradually before stopping."
+      ],
+      "commonMistakes": [
+        "Holding handrails while running.",
+        "Overstriding with heavy heel strikes."
+      ],
+      "suggestedRepMin": 15,
+      "suggestedRepMax": 30,
+      "alternativeIds": [
+        "ex_outdoor_run",
+        "ex_elliptical",
+        "ex_stationary_bike"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_incline_walk",
+      "name": "Incline Treadmill Walk",
+      "category": "CARDIO",
+      "primaryMuscleId": "mg_cardio",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_calves",
+        "mg_hamstrings"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "CARDIO",
+      "startingPosition": "Set incline between 6-12% and moderate walking speed.",
+      "executionSteps": [
+        "Walk briskly with natural arm swing and slight forward lean from ankles.",
+        "Drive smoothly through glutes and calves.",
+        "Breathe steadily."
+      ],
+      "commonMistakes": [
+        "Clinging tightly to top console.",
+        "Leaning heavily backward."
+      ],
+      "suggestedRepMin": 15,
+      "suggestedRepMax": 30,
+      "alternativeIds": [
+        "ex_stair_climber",
+        "ex_treadmill_run"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_rowing_machine",
+      "name": "Rowing Machine",
+      "category": "CARDIO",
+      "primaryMuscleId": "mg_cardio",
+      "secondaryMuscleIds": [
+        "mg_back",
+        "mg_quads",
+        "mg_core"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "CARDIO",
+      "startingPosition": "Strap feet securely, sit tall leaning slightly forward with straight arms.",
+      "executionSteps": [
+        "Drive forcefully with legs first.",
+        "Hinge torso slightly back then pull handle to lower ribs.",
+        "Reverse cleanly: arms, torso, then knees."
+      ],
+      "commonMistakes": [
+        "Pulling with arms before legs finish driving.",
+        "Rounding lower back heavily."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_stationary_bike",
+        "ex_elliptical"
+      ],
+      "videoFile": "concept-2-rowing-machine.mp4"
+    },
+    {
+      "id": "ex_stationary_bike",
+      "name": "Stationary Bike",
+      "category": "CARDIO",
+      "primaryMuscleId": "mg_cardio",
+      "secondaryMuscleIds": [
+        "mg_quads",
+        "mg_calves"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "CARDIO",
+      "startingPosition": "Adjust seat so knee keeps a slight 20-30 degree bend at bottom of pedal stroke.",
+      "executionSteps": [
+        "Maintain smooth circular cadence with relaxed upper body.",
+        "Adjust resistance for target intensity.",
+        "Pedal lightly to cool down."
+      ],
+      "commonMistakes": [
+        "Seat set too low straining knees.",
+        "Hunching shoulders heavily onto bars."
+      ],
+      "suggestedRepMin": 15,
+      "suggestedRepMax": 30,
+      "alternativeIds": [
+        "ex_elliptical",
+        "ex_treadmill_run"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_elliptical",
+      "name": "Elliptical Trainer",
+      "category": "CARDIO",
+      "primaryMuscleId": "mg_cardio",
+      "secondaryMuscleIds": [
+        "mg_quads",
+        "mg_glutes"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "CARDIO",
+      "startingPosition": "Step onto pedals securely keeping posture tall and eyes forward.",
+      "executionSteps": [
+        "Push and pull smoothly through legs and moving handles.",
+        "Keep feet flat on pedals throughout stride.",
+        "Maintain controlled breathing."
+      ],
+      "commonMistakes": [
+        "Bouncing toes aggressively.",
+        "Leaning slumped onto fixed handles."
+      ],
+      "suggestedRepMin": 15,
+      "suggestedRepMax": 30,
+      "alternativeIds": [
+        "ex_stationary_bike",
+        "ex_treadmill_run"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_stair_climber",
+      "name": "Stair Climber",
+      "category": "CARDIO",
+      "primaryMuscleId": "mg_cardio",
+      "secondaryMuscleIds": [
+        "mg_glutes",
+        "mg_quads",
+        "mg_calves"
+      ],
+      "equipmentId": "eq_machine",
+      "exerciseType": "CARDIO",
+      "startingPosition": "Start slow setting steady rhythmic stepping speed.",
+      "executionSteps": [
+        "Step full foot flat onto steps driving through glutes.",
+        "Keep torso tall with only light fingertip balance.",
+        "Finish with gentle cooldown pace."
+      ],
+      "commonMistakes": [
+        "Hanging body weight on railings.",
+        "Rapid shallow toe stepping."
+      ],
+      "suggestedRepMin": 10,
+      "suggestedRepMax": 20,
+      "alternativeIds": [
+        "ex_incline_walk",
+        "ex_elliptical"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_jump_rope",
+      "name": "Jump Rope",
+      "category": "CARDIO",
+      "primaryMuscleId": "mg_cardio",
+      "secondaryMuscleIds": [
+        "mg_calves",
+        "mg_shoulders"
+      ],
+      "equipmentId": "eq_other",
+      "exerciseType": "CARDIO",
+      "startingPosition": "Hold handles loosely near hips with elbows tucked.",
+      "executionSteps": [
+        "Turn rope primarily with crisp wrist rotations.",
+        "Bounce lightly 1-2 inches off balls of feet.",
+        "Keep knees soft on every landing."
+      ],
+      "commonMistakes": [
+        "Swinging entire arms widely.",
+        "Jumping unnecessarily high."
+      ],
+      "suggestedRepMin": 1,
+      "suggestedRepMax": 5,
+      "alternativeIds": [
+        "ex_treadmill_run",
+        "ex_mountain_climber"
+      ],
+      "videoFile": null
+    },
+    {
+      "id": "ex_outdoor_run",
+      "name": "Outdoor Run",
+      "category": "CARDIO",
+      "primaryMuscleId": "mg_cardio",
+      "secondaryMuscleIds": [
+        "mg_quads",
+        "mg_calves",
+        "mg_hamstrings"
+      ],
+      "equipmentId": "eq_bodyweight",
+      "exerciseType": "CARDIO",
+      "startingPosition": "Warm up joints lightly and choose a steady comfortable starting pace.",
+      "executionSteps": [
+        "Keep cadence smooth with relaxed shoulders and gentle forward lean.",
+        "Land quietly beneath hips.",
+        "Finish with 5 minutes easy walking."
+      ],
+      "commonMistakes": [
+        "Starting too fast.",
+        "Tensing shoulders and hands."
+      ],
+      "suggestedRepMin": 15,
+      "suggestedRepMax": 45,
+      "alternativeIds": [
+        "ex_treadmill_run",
+        "ex_stationary_bike"
+      ],
+      "videoFile": null
+    }
+  ]
+}

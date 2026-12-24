@@ -1,0 +1,27 @@
+{
+  "fps": 30,
+  "seams": [
+    {
+      "id": "purpose→library",
+      "cut": 6.2,
+      "technique": "cut-the-curve LEFT",
+      "exit": { "selector": "#s01-instant-purpose", "axis": "x", "dir": -1, "dur": 0.3 },
+      "entry": { "selector": "#s02-library", "axis": "x", "dir": -1, "dur": 0.38, "travel": 12 }
+    },
+    {
+      "id": "library→reports",
+      "cut": 13.15,
+      "technique": "cut-the-curve LEFT",
+      "exit": { "selector": "#s02-library", "axis": "x", "dir": -1, "dur": 0.3 },
+      "entry": { "selector": "#s03-reports", "axis": "x", "dir": -1, "dur": 0.38, "travel": 12 }
+    },
+    {
+      "id": "reports→endcard",
+      "cut": 23.1,
+      "technique": "inverse zoom-through",
+      "blur": 18,
+      "exit": { "selector": "#s03-reports", "axis": "z", "dir": -1, "dur": 0.25 },
+      "entry": { "selector": "#s04-endcard", "axis": "z", "dir": -1, "dur": 0.55, "scanRoot": "#s04-endcard" }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GymLedger</string>
+    <string name="timer_channel_ongoing">Active Rest Timer</string>
+    <string name="timer_channel_complete">Rest Timer Complete</string>
+</resources>

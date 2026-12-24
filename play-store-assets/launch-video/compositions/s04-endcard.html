@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 44%, rgba(14, 165, 233, 0.18), rgba(244, 247, 251, 0) 48%),
+        #f4f7fb;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      color: #0f172a;
+    }
+    #s04-lockup {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    #s04-icon {
+      width: 148px;
+      height: 148px;
+      border-radius: 36px;
+      box-shadow: 0 24px 60px rgba(3, 105, 161, 0.3);
+    }
+    #s04-wordmark {
+      font-family: "Outfit", sans-serif;
+      font-size: 112px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #0f172a;
+    }
+    #s04-tag {
+      font-size: 38px;
+      font-weight: 600;
+      color: #475569;
+    }
+    #s04-cta {
+      padding: 20px 46px;
+      border-radius: 999px;
+      background: var(--accent, #0369a1);
+      color: #ffffff;
+      font-family: "Outfit", sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      box-shadow: 0 18px 44px rgba(3, 105, 161, 0.32);
+    }
+    #s04-meta {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #64748b;
+    }
+  </style>
+  <div id="root" data-composition-id="s04-endcard" data-width="1920" data-height="1080" data-hold>
+    <div id="s04-lockup" data-beat="endcard">
+      <img id="s04-icon" src="assets/icon.png" alt="GymLedger Icon" />
+      <div id="s04-wordmark" data-var-text="brand">GymLedger</div>
+    </div>
+    <div id="s04-tag">Offline Gym Log · 110+ Exercises · Body Reports</div>
+    <div id="s04-cta" data-var-text="cta">Get GymLedger on Android</div>
+    <div id="s04-meta">ZERO ACCOUNTS • ZERO HASSLE • 100% LOCAL</div>
+  </div>
+  <script>
+    // Arrives composed inside inverse zoom-through pull-back, subtle emphasis on "Get GymLedger on Android" (~2.8s in)
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s04-lockup", { opacity: 1 }, { opacity: 1, duration: 7.9 }, 0);
+    tl.fromTo("#s04-cta", { scale: 1 }, { scale: 1.04, duration: 0.35, ease: "power2.out" }, 2.7);
+    tl.to("#s04-cta", { scale: 1, duration: 0.45, ease: "power2.inOut" }, 3.15);
+    window.__timelines["s04-endcard"] = tl;
+  </script>
+</template>

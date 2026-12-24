@@ -1,0 +1,176 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"brand","type":"string","label":"Brand Name","default":"GymLedger"},
+    {"id":"subline","type":"string","label":"Value Summary","default":"Log sets · Auto rest timer · 100% offline"},
+    {"id":"cta","type":"string","label":"CTA Label","default":"Get GymLedger on Android"},
+    {"id":"accent","type":"color","label":"Primary Accent","default":"#0369A1"},
+    {"id":"canvas-deep","type":"color","label":"Stage Ground","default":"#F4F7FB"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Outfit"; font-weight: 600; src: url("assets/fonts/outfit_600.ttf") format("truetype"); }
+      @font-face { font-family: "Outfit"; font-weight: 700; src: url("assets/fonts/outfit_700.ttf") format("truetype"); }
+      @font-face { font-family: "Outfit"; font-weight: 800; src: url("assets/fonts/outfit_800.ttf") format("truetype"); }
+      @font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; src: url("assets/fonts/plus_jakarta_sans_400.ttf") format("truetype"); }
+      @font-face { font-family: "Plus Jakarta Sans"; font-weight: 500; src: url("assets/fonts/plus_jakarta_sans_500.ttf") format("truetype"); }
+      @font-face { font-family: "Plus Jakarta Sans"; font-weight: 600; src: url("assets/fonts/plus_jakarta_sans_600.ttf") format("truetype"); }
+      @font-face { font-family: "JetBrains Mono"; font-weight: 500; src: url("assets/fonts/jetbrains_mono_500.ttf") format("truetype"); }
+      @font-face { font-family: "JetBrains Mono"; font-weight: 700; src: url("assets/fonts/jetbrains_mono_700.ttf") format("truetype"); }
+
+      :root {
+        --accent: #0369a1;
+        --canvas-deep: #f4f7fb;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1920px; height: 1080px; overflow: hidden;
+        background: var(--canvas-deep, #f4f7fb);
+        font-family: "Plus Jakarta Sans", sans-serif; color: #0f172a;
+      }
+      #root {
+        position: relative; width: 1920px; height: 1080px; overflow: hidden;
+        background: var(--canvas-deep, #f4f7fb);
+      }
+      .scene-host {
+        position: absolute; inset: 0; width: 1920px; height: 1080px;
+        transform-origin: center center; will-change: transform, opacity;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="31"
+      data-width="1920"
+      data-height="1080"
+    >
+      <!-- Visual Scenes synced to Voiceover pauses -->
+      <div
+        id="s01-instant-purpose"
+        class="scene-host"
+        data-composition-id="s01-instant-purpose"
+        data-composition-src="compositions/s01-instant-purpose.html"
+        data-track-kind="graphics"
+        data-start="0"
+        data-duration="6.2"
+        data-track-index="0"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 1"
+      ></div>
+      <div
+        id="s02-library"
+        class="scene-host"
+        data-composition-id="s02-library"
+        data-composition-src="compositions/s02-library.html"
+        data-track-kind="graphics"
+        data-start="6.2"
+        data-duration="6.95"
+        data-track-index="1"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 2"
+      ></div>
+      <div
+        id="s03-reports"
+        class="scene-host"
+        data-composition-id="s03-reports"
+        data-composition-src="compositions/s03-reports.html"
+        data-track-kind="graphics"
+        data-start="13.15"
+        data-duration="9.95"
+        data-track-index="2"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 3"
+      ></div>
+      <div
+        id="s04-endcard"
+        class="scene-host"
+        data-composition-id="s04-endcard"
+        data-composition-src="compositions/s04-endcard.html"
+        data-track-kind="graphics"
+        data-start="23.1"
+        data-duration="7.9"
+        data-track-index="3"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 4"
+      ></div>
+
+      <!-- Voiceover (Normalized -16 LUFS, clarity EQ + -1 dBTP limiter) -->
+      <audio
+        id="vo-main"
+        class="clip"
+        src="assets/audio/voiceover.mp3"
+        data-start="0.1"
+        data-duration="29.96"
+        data-volume="1"
+        data-track-index="10"
+        data-fx-chain="{&quot;version&quot;:1,&quot;nodes&quot;:[{&quot;type&quot;:&quot;highpass&quot;,&quot;id&quot;:&quot;vo-hp&quot;,&quot;label&quot;:&quot;Remove rumble&quot;,&quot;params&quot;:{&quot;frequency&quot;:80}},{&quot;type&quot;:&quot;peaking&quot;,&quot;id&quot;:&quot;vo-cl&quot;,&quot;label&quot;:&quot;Vocal clarity&quot;,&quot;params&quot;:{&quot;frequency&quot;:3000,&quot;gain&quot;:2,&quot;q&quot;:1}},{&quot;type&quot;:&quot;limiter&quot;,&quot;id&quot;:&quot;vo-lim&quot;,&quot;params&quot;:{&quot;limit&quot;:-1}}]}"
+      ></audio>
+
+      <!-- Background Music (CC-BY 3.0 Upbeat Corporate, ducked under voiceover) -->
+      <audio
+        id="bgm-main"
+        class="clip"
+        src="assets/audio/bgm.mp3"
+        data-timeline-role="music"
+        data-start="0"
+        data-duration="31"
+        data-fade-in="0.35"
+        data-fade-out="1.4"
+        data-track-index="11"
+        data-automation="{&quot;version&quot;:1,&quot;lanes&quot;:[{&quot;target&quot;:&quot;volume&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:0.16},{&quot;t&quot;:0.25,&quot;v&quot;:0.14},{&quot;t&quot;:29.5,&quot;v&quot;:0.14},{&quot;t&quot;:30.0,&quot;v&quot;:0.34},{&quot;t&quot;:31,&quot;v&quot;:0.34}]}]}"
+      ></audio>
+
+      <!-- Synced SFX (CC0 Freesound clicks + HyperFrames bundled whoosh/pop/impact) -->
+      <audio id="sfx-click-1" class="clip" src="assets/audio/sfx/ui-click-1.mp3" data-start="1.65" data-duration="0.16" data-volume="0.35" data-track-index="12"></audio>
+      <audio id="sfx-pop-1" class="clip" src="assets/audio/sfx/pop.mp3" data-start="2.05" data-duration="0.72" data-volume="0.28" data-track-index="13"></audio>
+      <audio id="sfx-click-2" class="clip" src="assets/audio/sfx/ui-click-2.mp3" data-start="4.1" data-duration="0.12" data-volume="0.35" data-track-index="12"></audio>
+      <audio id="sfx-whoosh-1" class="clip" src="assets/audio/sfx/whoosh-short.mp3" data-start="6.05" data-duration="0.57" data-volume="0.30" data-track-index="14"></audio>
+      <audio id="sfx-click-3" class="clip" src="assets/audio/sfx/ui-click-1.mp3" data-start="7.8" data-duration="0.16" data-volume="0.32" data-track-index="12"></audio>
+      <audio id="sfx-click-4" class="clip" src="assets/audio/sfx/ui-click-2.mp3" data-start="10.4" data-duration="0.12" data-volume="0.32" data-track-index="12"></audio>
+      <audio id="sfx-whoosh-2" class="clip" src="assets/audio/sfx/whoosh.mp3" data-start="13.0" data-duration="0.57" data-volume="0.30" data-track-index="14"></audio>
+      <audio id="sfx-click-5" class="clip" src="assets/audio/sfx/ui-click-1.mp3" data-start="14.9" data-duration="0.16" data-volume="0.32" data-track-index="12"></audio>
+      <audio id="sfx-pop-2" class="clip" src="assets/audio/sfx/pop.mp3" data-start="18.4" data-duration="0.72" data-volume="0.30" data-track-index="13"></audio>
+      <audio id="sfx-impact-1" class="clip" src="assets/audio/sfx/impact-bass-2.mp3" data-start="22.8" data-duration="2.59" data-volume="0.34" data-track-index="15"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+
+      // <seams:auto> — generated by seam-stamp.mjs from ledger.json; do not hand-edit.
+      // Regenerate: node <motion-doctrine>/scripts/seam-stamp.mjs --ledger ledger.json --write index.html
+      gsap.set("#s01-instant-purpose", { autoAlpha: 1, xPercent: 0, yPercent: 0, scale: 1, filter: "blur(0px)", transformOrigin: "50% 50%" });
+      gsap.set(["#s02-library","#s03-reports"], { autoAlpha: 0, xPercent: 0, yPercent: 0, scale: 1, filter: "blur(0px)", transformOrigin: "50% 50%" });
+      gsap.set("#s04-endcard", { autoAlpha: 0, scale: 1.25, filter: "blur(18px)", xPercent: 0, yPercent: 0, transformOrigin: "50% 50%" });
+      
+      // SEAM — purpose→library : cut-the-curve LEFT (cut @6.2)
+      tl.to("#s01-instant-purpose", { xPercent: -12, autoAlpha: 0, duration: 0.3, ease: "power3.in" }, 5.9);
+      tl.set("#s01-instant-purpose", { autoAlpha: 0 }, 6.2);
+      tl.fromTo("#s02-library", { xPercent: 12, autoAlpha: 0.35 }, { xPercent: 0, autoAlpha: 1, duration: 0.38, ease: "power4.out", immediateRender: false }, 6.2);
+      
+      // SEAM — library→reports : cut-the-curve LEFT (cut @13.15)
+      tl.to("#s02-library", { xPercent: -12, autoAlpha: 0, duration: 0.3, ease: "power3.in" }, 12.85);
+      tl.set("#s02-library", { autoAlpha: 0 }, 13.15);
+      tl.fromTo("#s03-reports", { xPercent: 12, autoAlpha: 0.35 }, { xPercent: 0, autoAlpha: 1, duration: 0.38, ease: "power4.out", immediateRender: false }, 13.15);
+      
+      // SEAM — reports→endcard : inverse zoom-through (cut @23.1)
+      tl.to("#s03-reports", { scale: 0.8, filter: "blur(18px)", duration: 0.25, ease: "power3.in" }, 22.85);
+      tl.to("#s03-reports", { autoAlpha: 0, duration: 0.25, ease: "none" }, 22.85);
+      tl.set("#s03-reports", { autoAlpha: 0 }, 23.1);
+      tl.fromTo("#s04-endcard", { autoAlpha: 0.15, scale: 1.25, filter: "blur(18px)" }, { autoAlpha: 1, scale: 1.0, filter: "blur(0px)", duration: 0.55, ease: "expo.out", immediateRender: false }, 23.1);
+      
+      // </seams:auto>
+    </script>
+  </body>
+</html>

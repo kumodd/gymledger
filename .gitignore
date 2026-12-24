@@ -1,0 +1,34 @@
+# Android / Gradle / Kotlin / IDE
+**/build/
+**/.gradle/
+**/.kotlin/
+android/local.properties
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.iml
+.idea/
+captures/
+.cxx/
+.externalNativeBuild/
+*.jks
+*.keystore
+
+# HyperFrames / Node / Scratch & Intermediate Media
+**/.hyperframes/
+**/node_modules/
+**/.tmp-html/
+exercise-demos/
+play-store-assets/raw-captures/
+play-store-assets/raw-recordings/
+
+# OS / Temp / Logs
+.DS_Store
+._*
+Thumbs.db
+*.log
+*.tmp
+*.swp

@@ -1,0 +1,154 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 78% 22%, rgba(14, 165, 233, 0.16), rgba(244, 247, 251, 0) 48%),
+        radial-gradient(circle at 18% 85%, rgba(16, 185, 129, 0.14), rgba(244, 247, 251, 0) 46%),
+        #f4f7fb;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 46px 140px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      color: #0f172a;
+    }
+    #s01-left {
+      width: 880px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    #s01-brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    #s01-brand img {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      box-shadow: 0 10px 24px rgba(3, 105, 161, 0.24);
+    }
+    #s01-brand-name {
+      font-family: "Outfit", sans-serif;
+      font-size: 38px;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+    }
+    #s01-pill {
+      margin-left: 8px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: #ecfdf5;
+      border: 1.5px solid #6ee7b7;
+      color: #047857;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    #s01-title {
+      font-family: "Outfit", sans-serif;
+      font-size: 92px;
+      font-weight: 800;
+      line-height: 1.03;
+      letter-spacing: -0.03em;
+      color: #0f172a;
+    }
+    #s01-title span {
+      color: var(--accent, #0369a1);
+    }
+    #s01-sub {
+      font-size: 34px;
+      font-weight: 600;
+      color: #475569;
+    }
+    #s01-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .s01-b {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 24px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+      font-size: 30px;
+      font-weight: 600;
+      color: #0f172a;
+      width: fit-content;
+    }
+    .s01-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #059669;
+    }
+    .s01-dot.blue {
+      background: #0369a1;
+    }
+    .s01-dot.amber {
+      background: #d97706;
+    }
+    .s01-device {
+      width: 472px;
+      padding: 12px;
+      border-radius: 48px;
+      background: #0f172a;
+      box-shadow: 0 36px 90px rgba(15, 23, 42, 0.25);
+    }
+    .s01-device video {
+      width: 448px;
+      height: 946px;
+      border-radius: 36px;
+      display: block;
+      object-fit: cover;
+    }
+  </style>
+  <div id="root" data-composition-id="s01-instant-purpose" data-width="1920" data-height="1080">
+    <div id="s01-left" data-beat="instant-purpose">
+      <div id="s01-brand">
+        <img src="assets/icon.png" alt="GymLedger" />
+        <span id="s01-brand-name" data-var-text="brand">GymLedger</span>
+        <span id="s01-pill">100% OFFLINE</span>
+      </div>
+      <h1 id="s01-title">Offline <span>Gym Workout</span> Tracker</h1>
+      <p id="s01-sub" data-var-text="subline">Log sets · Auto rest timer · 100% offline</p>
+      <div id="s01-bullets">
+        <div id="s01-b1" class="s01-b"><span class="s01-dot"></span> Tap ✓ to log sets &amp; reps</div>
+        <div id="s01-b2" class="s01-b"><span class="s01-dot blue"></span> Live rest timer starts automatically</div>
+        <div id="s01-b3" class="s01-b"><span class="s01-dot amber"></span> Zero accounts · Stored on-device</div>
+      </div>
+    </div>
+    <div class="s01-device">
+      <video
+        id="v01-workout"
+        class="clip"
+        src="assets/footage/clip-01-workout.mp4"
+        data-start="0"
+        data-duration="6.2"
+        data-track-index="0"
+        muted
+        playsinline
+      ></video>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Real recorded footage is playing from Frame 0; highlight bullet beats cleanly as actions happen
+    tl.fromTo("#s01-b1", { x: 0, opacity: 1 }, { x: 0, borderColor: "#059669", backgroundColor: "#ecfdf5", duration: 0.28 }, 1.6);
+    tl.fromTo("#s01-b2", { x: 0, opacity: 1 }, { x: 0, borderColor: "#0369a1", backgroundColor: "#e0f2fe", duration: 0.28 }, 2.2);
+    tl.fromTo("#s01-b3", { x: 0, opacity: 1 }, { x: 0, borderColor: "#d97706", backgroundColor: "#fef3c7", duration: 0.28 }, 4.1);
+    window.__timelines["s01-instant-purpose"] = tl;
+  </script>
+</template>

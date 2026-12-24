@@ -1,0 +1,130 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 72% 45%, rgba(14, 165, 233, 0.16), rgba(244, 247, 251, 0) 48%),
+        #f4f7fb;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 46px 140px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      color: #0f172a;
+    }
+    #s02-left {
+      width: 860px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    #s02-eyebrow {
+      align-self: flex-start;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1.5px solid #f59e0b;
+      color: #b45309;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    #s02-title {
+      font-family: "Outfit", sans-serif;
+      font-size: 90px;
+      font-weight: 800;
+      line-height: 1.03;
+      letter-spacing: -0.03em;
+      color: #0f172a;
+    }
+    #s02-title span {
+      color: var(--accent, #0369a1);
+    }
+    #s02-stats {
+      display: flex;
+      gap: 20px;
+    }
+    .s02-stat {
+      padding: 20px 28px;
+      border-radius: 20px;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .s02-num {
+      font-family: "Outfit", sans-serif;
+      font-size: 52px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .s02-lbl {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #64748b;
+    }
+    #s02-note {
+      font-size: 32px;
+      font-weight: 500;
+      color: #475569;
+      line-height: 1.4;
+    }
+    .s02-device {
+      width: 472px;
+      padding: 12px;
+      border-radius: 48px;
+      background: #0f172a;
+      box-shadow: 0 36px 90px rgba(15, 23, 42, 0.25);
+    }
+    .s02-device video {
+      width: 448px;
+      height: 946px;
+      border-radius: 36px;
+      display: block;
+      object-fit: cover;
+    }
+  </style>
+  <div id="root" data-composition-id="s02-library" data-width="1920" data-height="1080">
+    <div id="s02-left" data-beat="library">
+      <div id="s02-eyebrow">EXERCISE LIBRARY</div>
+      <h1 id="s02-title">
+        110+ Exercises<br /><span>With Filters.</span>
+      </h1>
+      <div id="s02-stats">
+        <div class="s02-stat">
+          <span class="s02-num">110+</span>
+          <span class="s02-lbl">MOVES</span>
+        </div>
+        <div class="s02-stat">
+          <span class="s02-num" style="color: #059669">69</span>
+          <span class="s02-lbl">HD VIDEOS</span>
+        </div>
+      </div>
+      <p id="s02-note">Filter by muscle, equipment, or HD video — filters stay saved automatically.</p>
+    </div>
+    <div class="s02-device">
+      <video
+        id="v02-library"
+        class="clip"
+        src="assets/footage/clip-02-library.mp4"
+        data-start="0"
+        data-duration="6.95"
+        data-track-index="0"
+        muted
+        playsinline
+      ></video>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s02-stats", { y: 16, opacity: 0.9 }, { y: 0, opacity: 1, duration: 0.35, ease: "power4.out" }, 0.15);
+    window.__timelines["s02-library"] = tl;
+  </script>
+</template>
